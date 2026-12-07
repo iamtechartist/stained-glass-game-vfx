@@ -2,9 +2,13 @@
 
 A real-time game VFX sequence that runs in the browser, built with three.js on WebGPU and TSL shaders, with a WebGL 2 fallback. It is one 15-second spell fight on a loop that you can pause, scrub and slow to quarter speed. Everything in it is in this repository to take apart and reuse: the shaders, two rigged characters with their animation clips, a Gothic hall and a sound track made in code.
 
-**[Play it live](https://iamtechartist.com/stained-glass-game-vfx/)** · MIT License · by [Techartist](https://iamtechartist.com/)
+## [See it live in your browser →](https://iamtechartist.com/stained-glass-game-vfx/)
 
-![A mage holds up a round stained-glass shield while rock spikes burst from the floor toward it](docs/preview.jpg)
+Nothing to install. Open the link, press Enter, and it plays with sound.
+
+[![A mage holds up a round stained-glass shield while rock spikes burst from the floor toward it. Click to see it live.](docs/preview.jpg)](https://iamtechartist.com/stained-glass-game-vfx/)
+
+MIT License · by [Techartist](https://iamtechartist.com/)
 
 ## What is in it
 
